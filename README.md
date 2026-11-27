@@ -1,6 +1,4 @@
-# nslite
-
-[![PyPI version](https://img.shields.io/pypi/v/nslite)](https://pypi.org/project/nslite/)
+# nslite  [![PyPI version](https://img.shields.io/pypi/v/nslite)](https://pypi.org/project/nslite/)
 
 A lightweight, beginner-friendly Python math library designed for secondary school students.
 
