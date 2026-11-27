@@ -1,5 +1,7 @@
 # nslite
 
+[![PyPI version](https://img.shields.io/pypi/v/nslite)](https://pypi.org/project/nslite/)
+
 A lightweight, beginner-friendly Python math library designed for secondary school students.
 
 `nslite` wraps NumPy and SciPy under the hood to handle mathematical computation, while keeping the interface completely native to standard Python types (lists, integers, and floats).
